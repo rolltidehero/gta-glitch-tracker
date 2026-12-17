@@ -6,14 +6,14 @@
 
   var DATA = {
     "meta": {
-      "asOf": "December 16, 2026",
+      "asOf": "December 17, 2026",
       "build": "1.002.001",
       "platformsLive": "PS5, Xbox Series X|S",
       "buildNote": "Shipped before launch",
       "platformsNote": "No PC version, no online mode",
       "patchNote": "No patch notes published",
       "repo": "rolltidehero/gta-glitch-tracker",
-      "asOfAt": "2026-12-16T07:59:54.797Z"
+      "asOfAt": "2026-12-17T07:05:11.277Z"
     },
     "sources": {
       "beebomBugs": {
