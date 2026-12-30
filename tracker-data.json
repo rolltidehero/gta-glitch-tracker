@@ -1,13 +1,13 @@
 {
   "meta": {
-    "asOf": "December 29, 2026",
+    "asOf": "December 30, 2026",
     "build": "1.002.001",
     "platformsLive": "PS5, Xbox Series X|S",
     "buildNote": "Shipped before launch",
     "platformsNote": "No PC version, no online mode",
     "patchNote": "No patch notes published",
     "repo": "rolltidehero/gta-glitch-tracker",
-    "asOfAt": "2026-12-29T07:44:47.941Z"
+    "asOfAt": "2026-12-30T09:58:48.834Z"
   },
   "defaults": {
     "ps5": "Unspecified",
